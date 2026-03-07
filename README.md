@@ -7,7 +7,7 @@ It serves as a central hub where recruiters, collaborators, and peers can learn 
 - **Version Control:** Git & GitHub  
 - **Deployment:** GitHub Pages
  ### Live Demo
-👉 [View Portfolio Website](https://likitha-m.github.io/portfolio/)
+👉 [View Portfolio Website](https://likitha-mooda.github.io/portfolio/)
 ## Contact
 Email: **likitha.likith612@gmail.com**
 
